@@ -35,7 +35,7 @@ const ExpenseList: React.FC = () => {
   // Initial load
   useEffect(() => {
     loadExpenses(filters);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    
   }, []);
 
   // Debounce search
